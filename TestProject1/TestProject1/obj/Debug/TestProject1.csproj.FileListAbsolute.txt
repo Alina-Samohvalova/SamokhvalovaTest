@@ -1,0 +1,10 @@
+C:\Users\Huawei\Desktop\УП\TestProject1\TestProject1\bin\Debug\TestProject1.exe.config
+C:\Users\Huawei\Desktop\УП\TestProject1\TestProject1\bin\Debug\TestProject1.exe
+C:\Users\Huawei\Desktop\УП\TestProject1\TestProject1\bin\Debug\TestProject1.pdb
+C:\Users\Huawei\Desktop\УП\TestProject1\TestProject1\bin\Debug\LibraryLib1.dll
+C:\Users\Huawei\Desktop\УП\TestProject1\TestProject1\bin\Debug\LibraryLib1.pdb
+C:\Users\Huawei\Desktop\УП\TestProject1\TestProject1\obj\Debug\TestProject1.csproj.AssemblyReference.cache
+C:\Users\Huawei\Desktop\УП\TestProject1\TestProject1\obj\Debug\TestProject1.csproj.CoreCompileInputs.cache
+C:\Users\Huawei\Desktop\УП\TestProject1\TestProject1\obj\Debug\TestProj.494AA513.Up2Date
+C:\Users\Huawei\Desktop\УП\TestProject1\TestProject1\obj\Debug\TestProject1.exe
+C:\Users\Huawei\Desktop\УП\TestProject1\TestProject1\obj\Debug\TestProject1.pdb
